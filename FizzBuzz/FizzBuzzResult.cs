@@ -1,9 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace FizzBuzz;
 
-namespace FizzBuzz;
-
-internal class FizzBuzzResult
+public sealed class FizzBuzzResult
 {
+    public string Output { get; set; } = string.Empty;
+    public int Count { get; set; }
 }

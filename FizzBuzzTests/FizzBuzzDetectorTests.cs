@@ -22,10 +22,10 @@ public class FizzBuzzDetectorTests
             "Mahmoud wants to work at Akvelon and achieve his goals through learning coding every day");
 
         Assert.Equal(
-            "Mahmoud wants Fizz work Buzz Fizz and achieve his Fizz through learning Buzz Fizz every day",
+            "Mahmoud wants Fizz work Buzz Fizz and achieve Fizz Buzz through Fizz coding every FizzBuzz",
             result.Output);
 
-        Assert.Equal(8, result.Count);
+        Assert.Equal(7, result.Count);
     }
 
     [Fact]
@@ -35,10 +35,10 @@ public class FizzBuzzDetectorTests
             "ab cd ef gh ij kl mn op qr st uv wx yz aa bb cc");
 
         Assert.Equal(
-            "ab cd Fizz gh Buzz Fizz mn op qr Fizz uv wx Fizz yz FizzBuzz cc",
+            "ab cd Fizz gh Buzz Fizz mn op Fizz Buzz uv Fizz yz aa FizzBuzz cc",
             result.Output);
 
-        Assert.Equal(6, result.Count);
+        Assert.Equal(7, result.Count);
     }
 
     [Fact]
@@ -61,10 +61,10 @@ public class FizzBuzzDetectorTests
             "Mahmoud   wants    to   work at Akvelon");
 
         Assert.Equal(
-            "Mahmoud   wants    Fizz   work Buzz Akvelon",
+            "Mahmoud   wants    Fizz   work Buzz Fizz",
             result.Output);
 
-        Assert.Equal(2, result.Count);
+        Assert.Equal(3, result.Count);
     }
 
     [Fact]
@@ -74,10 +74,10 @@ public class FizzBuzzDetectorTests
             "Mahmoud\twants to\nwork at Akvelon");
 
         Assert.Equal(
-            "Mahmoud\twants Fizz\nwork Buzz",
+            "Mahmoud\twants Fizz\nwork Buzz Fizz",
             result.Output);
 
-        Assert.Equal(2, result.Count);
+        Assert.Equal(3, result.Count);
     }
 
     [Fact]
@@ -100,10 +100,10 @@ public class FizzBuzzDetectorTests
             "Mahmoud !!! wants @@@ to work at Akvelon");
 
         Assert.Equal(
-            "Mahmoud !!! wants @@@ Fizz work Buzz Akvelon",
+            "Mahmoud !!! wants @@@ Fizz work Buzz Fizz",
             result.Output);
 
-        Assert.Equal(2, result.Count);
+        Assert.Equal(3, result.Count);
     }
 
     [Fact]
